@@ -65,6 +65,17 @@ A separate **Timeline** tab (next to Timer at the top of the timer page) is a ru
 </details>
 
 <details>
+<summary><b>OBS Overlay</b></summary>
+
+Show the live timer on a recording or stream. The overlay displays the current block, countdown and time label, and follows the timer page as the round runs. The OBS icon at the right of the timer page's top bar opens the setup instructions, a Copy URL button and the appearance settings.
+
+- **Setup.** In OBS, choose Docks → Custom Browser Docks, add the timer page's address, and run the trial from that dock. Then add the overlay address to your scene as a Browser Source. The dock and the source must load from the same web address.
+- **Scaling.** The overlay scales to fit the width and height you give the source.
+- **Appearance.** Set the size of the block name, countdown, time label and pause timer. Pick colors for each, including separate countdown colors for the last 30 seconds, the last 10 seconds and overtime, and paused. Changes show on the overlay immediately.
+- **Defaults.** Light text with a soft shadow on a transparent background, so it reads over video. The background can be set to a solid color, and the pause timer stays hidden unless you turn it on.
+</details>
+
+<details>
 <summary><b>Trial Clock</b></summary>
 
 A bar at the bottom of the timer page shows the current time and the time elapsed since the trial started. Set the start time once (defaults to now, editable); it locks in after you confirm. Elapsed time turns red past 180 minutes, the AMTA all-loss-time threshold. The start time is saved with the session and with saved trials.
@@ -139,7 +150,7 @@ Linked blocks are marked with a small scales icon in setup, and with a link icon
 
 **v1.0.0** was tested to timekeep at the DC Regional on 1/25/2026 and performed reliably under live competition conditions.
 
-Future versions contain many improvements, but have not yet been tested in a live round.
+Bailiff **v4.1.0** was later used to timekeep during Langley's 2026 intramural tournament.
 
 ## License
 
